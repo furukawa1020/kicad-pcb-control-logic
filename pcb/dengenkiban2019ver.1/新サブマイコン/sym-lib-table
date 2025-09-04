@@ -1,0 +1,4 @@
+(sym_lib_table
+  (lib (name 新サブマイコン-rescue)(type Legacy)(uri ${KIPRJMOD}/新サブマイコン-rescue.lib)(options "")(descr ""))
+  (lib (name 新サブマイコン-yyyyy-rescue)(type Legacy)(uri "${KIPRJMOD}/新サブマイコン yyyyy-rescue.lib")(options "")(descr ""))
+)

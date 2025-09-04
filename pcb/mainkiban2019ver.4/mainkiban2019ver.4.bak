@@ -1,0 +1,1967 @@
+EESchema Schematic File Version 4
+LIBS:mainkiban2019ver.4-cache
+EELAYER 26 0
+EELAYER END
+$Descr A3 16535 11693
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L HC-SR04:HC-SR04 U2
+U 1 1 5C6A66C4
+P 13300 2400
+F 0 "U2" H 13730 2396 50  0000 L CNN
+F 1 "HC-SR04" H 13730 2305 50  0000 L CNN
+F 2 "XCVR_HC-SR04" H 13300 2400 50  0001 L BNN
+F 3 "None" H 13300 2400 50  0001 L BNN
+F 4 "HC-SR04" H 13300 2400 50  0001 L BNN "フィールド4"
+F 5 "超音波センサモジュール" H 13300 2400 50  0001 L BNN "フィールド5"
+F 6 "OSEPP" H 13300 2400 50  0001 L BNN "フィールド6"
+F 7 "Warning" H 13300 2400 50  0001 L BNN "フィールド7"
+F 8 "5.95 USD" H 13300 2400 50  0001 L BNN "フィールド8"
+F 9 "Forward" H 13300 2400 50  0000 C CNB "フィールド9"
+	1    13300 2400
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_02x10_Odd_Even J20
+U 1 1 5C6A6CF3
+P 4700 4100
+F 0 "J20" H 4750 4717 50  0000 C CNN
+F 1 "Conn_02x10_Top_Bottom_MountingPin" H 4750 4626 50  0000 C CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical" H 4700 4100 50  0001 C CNN
+F 3 "~" H 4700 4100 50  0001 C CNN
+F 4 "Line" H 4700 4100 50  0000 C CNB "フィールド4"
+	1    4700 4100
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J21
+U 1 1 5C6A70D7
+P 4700 4900
+F 0 "J21" H 4780 4892 50  0000 L CNN
+F 1 "Conn_01x02" H 4780 4801 50  0000 L CNN
+F 2 "Connector_JST:JST_XH_B03B-XH-A_1x03_P2.50mm_Vertical" H 4700 4900 50  0001 C CNN
+F 3 "~" H 4700 4900 50  0001 C CNN
+F 4 "HOSOKUsensor" H 4700 4900 50  0000 C CNB "フィールド4"
+	1    4700 4900
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x02 J17
+U 1 1 5C6A7123
+P 4600 6400
+F 0 "J17" H 4680 6392 50  0000 L CNN
+F 1 "Conn_01x02" H 4680 6301 50  0000 L CNN
+F 2 "Connector_JST:JST_XH_B02B-XH-A_1x02_P2.50mm_Vertical" H 4600 6400 50  0001 C CNN
+F 3 "~" H 4600 6400 50  0001 C CNN
+F 4 "dengen" H 4600 6400 50  0000 C CNB "フィールド4"
+	1    4600 6400
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_02x05_Odd_Even J23
+U 1 1 5C6A735A
+P 10400 2400
+F 0 "J23" H 10450 2817 50  0000 C CNN
+F 1 "Conn_02x05_Top_Bottom" H 10450 2726 50  0000 C CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical" H 10400 2400 50  0001 C CNN
+F 3 "~" H 10400 2400 50  0001 C CNN
+F 4 "VNH1" H 10400 2400 50  0000 C CNB "フィールド4"
+	1    10400 2400
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J1
+U 1 1 5C6A7471
+P 2050 4450
+F 0 "J1" H 2130 4492 50  0000 L CNN
+F 1 "Conn_01x03" H 2130 4401 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" H 2050 4450 50  0001 C CNN
+F 3 "~" H 2050 4450 50  0001 C CNN
+F 4 "Ball1" H 2050 4450 50  0000 C CNB "フィールド4"
+	1    2050 4450
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R_Small R1
+U 1 1 5C7153A9
+P 9650 7550
+F 0 "R1" H 9709 7596 50  0000 L CNN
+F 1 "R_Small" H 9709 7505 50  0000 L CNN
+F 2 "" H 9650 7550 50  0001 C CNN
+F 3 "~" H 9650 7550 50  0001 C CNN
+	1    9650 7550
+	1    0    0    -1  
+$EndComp
+$Comp
+L XB24CDMPIT-001:XB24CDMPIT-001 U1
+U 1 1 5C7829F2
+P 2050 2600
+F 0 "U1" H 2050 2600 50  0001 L BNN
+F 1 "XB24CDMPIT-001" H 2050 2600 50  0001 L BNN
+F 2 "DIP-20" H 2050 2600 50  0001 L BNN
+F 3 "Digi International" H 2050 2600 50  0001 L BNN
+F 4 "None" H 2050 2600 50  0001 L BNN "フィールド4"
+F 5 "Unavailable" H 2050 2600 50  0001 L BNN "フィールド5"
+F 6 "Module Digi International" H 2050 2600 50  0001 L BNN "フィールド6"
+F 7 "XB24CDMPIT-001" H 2050 2600 50  0001 L BNN "フィールド7"
+F 8 "XBee S2C DigiMesh、2.4GHz、TH（PCB Ant）" H 2050 2600 50  0001 L BNN "フィールド8"
+F 9 "Xbee" H 2050 2600 50  0000 C CNB "フィールド9"
+	1    2050 2600
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x08 J19
+U 1 1 5C7EFC12
+P 4700 2900
+F 0 "J19" H 4780 2892 50  0000 L CNN
+F 1 "Conn_01x08" H 4780 2801 50  0000 L CNN
+F 2 "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical" H 4700 2900 50  0001 C CNN
+F 3 "~" H 4700 2900 50  0001 C CNN
+F 4 "Gyro" H 4700 2900 50  0000 C CNB "フィールド4"
+	1    4700 2900
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x04 J18
+U 1 1 5C7EFCC1
+P 4700 2000
+F 0 "J18" H 4780 1992 50  0000 L CNN
+F 1 "Conn_01x04" H 4780 1901 50  0000 L CNN
+F 2 "Connector_JST:JST_XH_B04B-XH-A_1x04_P2.50mm_Vertical" H 4700 2000 50  0001 C CNN
+F 3 "~" H 4700 2000 50  0001 C CNN
+F 4 "Kanshi" H 4700 2000 50  0000 C CNB "フィールド4"
+	1    4700 2000
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_02x05_Odd_Even J24
+U 1 1 5C8CDC2E
+P 10400 3100
+F 0 "J24" H 10450 3517 50  0000 C CNN
+F 1 "Conn_02x05_Top_Bottom" H 10450 3426 50  0000 C CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical" H 10400 3100 50  0001 C CNN
+F 3 "~" H 10400 3100 50  0001 C CNN
+F 4 "VNH2" H 10400 3100 50  0000 C CNB "フィールド4"
+	1    10400 3100
+	1    0    0    -1  
+$EndComp
+NoConn ~ 5000 4500
+NoConn ~ 5000 4600
+NoConn ~ 4500 4600
+NoConn ~ 10200 2600
+NoConn ~ 10700 2600
+NoConn ~ 10200 3300
+NoConn ~ 10700 3300
+$Comp
+L Connector_Generic:Conn_01x03 J2
+U 1 1 5C95B16B
+P 2050 4850
+F 0 "J2" H 2130 4892 50  0000 L CNN
+F 1 "Conn_01x03" H 2130 4801 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" H 2050 4850 50  0001 C CNN
+F 3 "~" H 2050 4850 50  0001 C CNN
+F 4 "Ball2" H 2050 4850 50  0000 C CNB "フィールド4"
+	1    2050 4850
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J3
+U 1 1 5C961D11
+P 2050 5250
+F 0 "J3" H 2130 5292 50  0000 L CNN
+F 1 "Conn_01x03" H 2130 5201 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" H 2050 5250 50  0001 C CNN
+F 3 "~" H 2050 5250 50  0001 C CNN
+F 4 "Ball3" H 2050 5250 50  0000 C CNB "フィールド4"
+	1    2050 5250
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J4
+U 1 1 5C9688B2
+P 2050 5650
+F 0 "J4" H 2130 5692 50  0000 L CNN
+F 1 "Conn_01x03" H 2130 5601 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" H 2050 5650 50  0001 C CNN
+F 3 "~" H 2050 5650 50  0001 C CNN
+F 4 "Ball4" H 2050 5650 50  0000 C CNB "フィールド4"
+	1    2050 5650
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J5
+U 1 1 5C96F5D5
+P 2050 6000
+F 0 "J5" H 2130 6042 50  0000 L CNN
+F 1 "Conn_01x03" H 2130 5951 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" H 2050 6000 50  0001 C CNN
+F 3 "~" H 2050 6000 50  0001 C CNN
+F 4 "Ball5" H 2050 6000 50  0000 C CNB "フィールド4"
+	1    2050 6000
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J6
+U 1 1 5C96F5DE
+P 2050 6400
+F 0 "J6" H 2130 6442 50  0000 L CNN
+F 1 "Conn_01x03" H 2130 6351 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" H 2050 6400 50  0001 C CNN
+F 3 "~" H 2050 6400 50  0001 C CNN
+F 4 "Ball6" H 2050 6400 50  0000 C CNB "フィールド4"
+	1    2050 6400
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J7
+U 1 1 5C96F5E7
+P 2050 6800
+F 0 "J7" H 2130 6842 50  0000 L CNN
+F 1 "Conn_01x03" H 2130 6751 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" H 2050 6800 50  0001 C CNN
+F 3 "~" H 2050 6800 50  0001 C CNN
+F 4 "Ball7" H 2050 6800 50  0000 C CNB "フィールド4"
+	1    2050 6800
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J8
+U 1 1 5C96F5F0
+P 2050 7200
+F 0 "J8" H 2130 7242 50  0000 L CNN
+F 1 "Conn_01x03" H 2130 7151 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" H 2050 7200 50  0001 C CNN
+F 3 "~" H 2050 7200 50  0001 C CNN
+F 4 "Ball8" H 2050 7200 50  0000 C CNB "フィールド4"
+	1    2050 7200
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J9
+U 1 1 5C976304
+P 2050 7600
+F 0 "J9" H 2130 7642 50  0000 L CNN
+F 1 "Conn_01x03" H 2130 7551 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" H 2050 7600 50  0001 C CNN
+F 3 "~" H 2050 7600 50  0001 C CNN
+F 4 "Ball9" H 2050 7600 50  0000 C CNB "フィールド4"
+	1    2050 7600
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J10
+U 1 1 5C97630E
+P 2050 8000
+F 0 "J10" H 2130 8042 50  0000 L CNN
+F 1 "Conn_01x03" H 2130 7951 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" H 2050 8000 50  0001 C CNN
+F 3 "~" H 2050 8000 50  0001 C CNN
+F 4 "Ball10" H 2050 8000 50  0000 C CNB "フィールド4"
+	1    2050 8000
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J11
+U 1 1 5C976317
+P 2050 8400
+F 0 "J11" H 2130 8442 50  0000 L CNN
+F 1 "Conn_01x03" H 2130 8351 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" H 2050 8400 50  0001 C CNN
+F 3 "~" H 2050 8400 50  0001 C CNN
+F 4 "Ball11" H 2050 8400 50  0000 C CNB "フィールド4"
+	1    2050 8400
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J12
+U 1 1 5C976320
+P 2050 8800
+F 0 "J12" H 2130 8842 50  0000 L CNN
+F 1 "Conn_01x03" H 2130 8751 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" H 2050 8800 50  0001 C CNN
+F 3 "~" H 2050 8800 50  0001 C CNN
+F 4 "Ball12" H 2050 8800 50  0000 C CNB "フィールド4"
+	1    2050 8800
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J13
+U 1 1 5C97632C
+P 2050 9150
+F 0 "J13" H 2130 9192 50  0000 L CNN
+F 1 "Conn_01x03" H 2130 9101 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" H 2050 9150 50  0001 C CNN
+F 3 "~" H 2050 9150 50  0001 C CNN
+F 4 "Ball13" H 2050 9150 50  0000 C CNB "フィールド4"
+	1    2050 9150
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J14
+U 1 1 5C976335
+P 2050 9550
+F 0 "J14" H 2130 9592 50  0000 L CNN
+F 1 "Conn_01x03" H 2130 9501 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" H 2050 9550 50  0001 C CNN
+F 3 "~" H 2050 9550 50  0001 C CNN
+F 4 "Ball14" H 2050 9550 50  0000 C CNB "フィールド4"
+	1    2050 9550
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J15
+U 1 1 5C97633E
+P 2050 9950
+F 0 "J15" H 2130 9992 50  0000 L CNN
+F 1 "Conn_01x03" H 2130 9901 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" H 2050 9950 50  0001 C CNN
+F 3 "~" H 2050 9950 50  0001 C CNN
+F 4 "Ball15" H 2050 9950 50  0000 C CNB "フィールド4"
+	1    2050 9950
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J16
+U 1 1 5C976347
+P 2050 10350
+F 0 "J16" H 2130 10392 50  0000 L CNN
+F 1 "Conn_01x03" H 2130 10301 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" H 2050 10350 50  0001 C CNN
+F 3 "~" H 2050 10350 50  0001 C CNN
+F 4 "Ball16" H 2050 10350 50  0000 C CNB "フィールド4"
+	1    2050 10350
+	1    0    0    -1  
+$EndComp
+$Comp
+L HC-SR04:HC-SR04 U3
+U 1 1 5CB1079C
+P 13300 3050
+F 0 "U3" H 13730 3046 50  0000 L CNN
+F 1 "HC-SR04" H 13730 2955 50  0000 L CNN
+F 2 "XCVR_HC-SR04" H 13300 3050 50  0001 L BNN
+F 3 "None" H 13300 3050 50  0001 L BNN
+F 4 "HC-SR04" H 13300 3050 50  0001 L BNN "フィールド4"
+F 5 "超音波センサモジュール" H 13300 3050 50  0001 L BNN "フィールド5"
+F 6 "OSEPP" H 13300 3050 50  0001 L BNN "フィールド6"
+F 7 "Warning" H 13300 3050 50  0001 L BNN "フィールド7"
+F 8 "5.95 USD" H 13300 3050 50  0001 L BNN "フィールド8"
+F 9 "Right" H 13300 3050 50  0000 C CNB "フィールド9"
+	1    13300 3050
+	1    0    0    -1  
+$EndComp
+$Comp
+L HC-SR04:HC-SR04 U4
+U 1 1 5CB1AE2B
+P 13300 3700
+F 0 "U4" H 13730 3696 50  0000 L CNN
+F 1 "HC-SR04" H 13730 3605 50  0000 L CNN
+F 2 "XCVR_HC-SR04" H 13300 3700 50  0001 L BNN
+F 3 "None" H 13300 3700 50  0001 L BNN
+F 4 "HC-SR04" H 13300 3700 50  0001 L BNN "フィールド4"
+F 5 "超音波センサモジュール" H 13300 3700 50  0001 L BNN "フィールド5"
+F 6 "OSEPP" H 13300 3700 50  0001 L BNN "フィールド6"
+F 7 "Warning" H 13300 3700 50  0001 L BNN "フィールド7"
+F 8 "5.95 USD" H 13300 3700 50  0001 L BNN "フィールド8"
+F 9 "Back" H 13300 3700 50  0000 C CNB "フィールド9"
+	1    13300 3700
+	1    0    0    -1  
+$EndComp
+$Comp
+L HC-SR04:HC-SR04 U5
+U 1 1 5CB1AE3B
+P 13300 4350
+F 0 "U5" H 13730 4346 50  0000 L CNN
+F 1 "HC-SR04" H 13730 4255 50  0000 L CNN
+F 2 "XCVR_HC-SR04" H 13300 4350 50  0001 L BNN
+F 3 "None" H 13300 4350 50  0001 L BNN
+F 4 "HC-SR04" H 13300 4350 50  0001 L BNN "フィールド4"
+F 5 "超音波センサモジュール" H 13300 4350 50  0001 L BNN "フィールド5"
+F 6 "OSEPP" H 13300 4350 50  0001 L BNN "フィールド6"
+F 7 "Warning" H 13300 4350 50  0001 L BNN "フィールド7"
+F 8 "5.95 USD" H 13300 4350 50  0001 L BNN "フィールド8"
+F 9 "Left" H 13300 4350 50  0000 C CNB "フィールド9"
+	1    13300 4350
+	1    0    0    -1  
+$EndComp
+$Comp
+L arduino:Arduino_Mega2560_Shield XA1
+U 1 1 5C759F0F
+P 7750 4550
+F 0 "XA1" H 7750 2170 60  0000 C CNN
+F 1 "Arduino_Mega2560_Shield" H 7750 2064 60  0000 C CNN
+F 2 "Arduino:Arduino_Mega2560_Shield" H 8450 7300 60  0001 C CNN
+F 3 "https://store.arduino.cc/arduino-mega-2560-rev3" H 8450 7300 60  0001 C CNN
+	1    7750 4550
+	1    0    0    -1  
+$EndComp
+Text Label 6450 6200 0    50   ~ 0
+GND
+Text Label 6450 6100 0    50   ~ 0
+GND
+Text Label 6450 6000 0    50   ~ 0
+GND
+Text Label 6450 5900 0    50   ~ 0
+GND
+Text Label 6450 5800 0    50   ~ 0
+GND
+NoConn ~ 1450 2500
+NoConn ~ 1450 2600
+NoConn ~ 1450 2700
+NoConn ~ 1450 2800
+NoConn ~ 1450 2900
+NoConn ~ 1450 3000
+NoConn ~ 2650 2200
+NoConn ~ 2650 2300
+NoConn ~ 2650 2400
+NoConn ~ 2650 2500
+NoConn ~ 2650 2600
+NoConn ~ 2650 2700
+NoConn ~ 2650 2800
+NoConn ~ 2650 2900
+NoConn ~ 2650 3000
+$Comp
+L Device:R_Small R2
+U 1 1 5D249521
+P 9650 8250
+F 0 "R2" H 9709 8296 50  0000 L CNN
+F 1 "R_Small" H 9709 8205 50  0000 L CNN
+F 2 "" H 9650 8250 50  0001 C CNN
+F 3 "~" H 9650 8250 50  0001 C CNN
+	1    9650 8250
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R_Small R3
+U 1 1 5D264403
+P 9650 8950
+F 0 "R3" H 9709 8996 50  0000 L CNN
+F 1 "R_Small" H 9709 8905 50  0000 L CNN
+F 2 "" H 9650 8950 50  0001 C CNN
+F 3 "~" H 9650 8950 50  0001 C CNN
+	1    9650 8950
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:LED D2
+U 1 1 5D3E0F27
+P 12050 7400
+F 0 "D2" H 12041 7616 50  0000 C CNN
+F 1 "LED" H 12041 7525 50  0000 C CNN
+F 2 "LED_THT:LED_D5.0mm" H 12050 7400 50  0001 C CNN
+F 3 "~" H 12050 7400 50  0001 C CNN
+F 4 "LED2" H 12050 7400 50  0000 C CNB "フィールド4"
+	1    12050 7400
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:LED D3
+U 1 1 5D40C3D7
+P 12050 7600
+F 0 "D3" H 12041 7816 50  0000 C CNN
+F 1 "LED" H 12041 7725 50  0000 C CNN
+F 2 "LED_THT:LED_D5.0mm" H 12050 7600 50  0001 C CNN
+F 3 "~" H 12050 7600 50  0001 C CNN
+F 4 "LED1" H 12050 7600 50  0000 C CNB "フィールド4"
+	1    12050 7600
+	1    0    0    -1  
+$EndComp
+Connection ~ 6450 5900
+Wire Wire Line
+	6450 5800 6450 5900
+Wire Wire Line
+	6450 5900 6450 6000
+Connection ~ 6450 6000
+Connection ~ 6450 6100
+Wire Wire Line
+	6450 6000 6450 6100
+Wire Wire Line
+	6450 6100 6450 6200
+NoConn ~ 9050 5800
+NoConn ~ 9050 5900
+$Comp
+L Switch:SW_Push SW1
+U 1 1 5DC748DB
+P 9300 7400
+F 0 "SW1" H 9300 7775 50  0000 C CNN
+F 1 "SW_Push" H 9300 7684 50  0000 C CNN
+F 2 "Button_Switch_THT:SW_PUSH-12mm" H 9300 7600 50  0001 C CNN
+F 3 "" H 9300 7600 50  0001 C CNN
+F 4 "Swich1" H 9300 7593 50  0000 C CNB "フィールド4"
+	1    9300 7400
+	1    0    0    -1  
+$EndComp
+$Comp
+L Switch:SW_Push SW2
+U 1 1 5DC749E6
+P 9300 8100
+F 0 "SW2" H 9300 8475 50  0000 C CNN
+F 1 "SW_Push" H 9300 8384 50  0000 C CNN
+F 2 "Button_Switch_THT:SW_PUSH-12mm" H 9300 8300 50  0001 C CNN
+F 3 "" H 9300 8300 50  0001 C CNN
+F 4 "Swich2" H 9300 8293 50  0000 C CNB "フィールド4"
+	1    9300 8100
+	1    0    0    -1  
+$EndComp
+$Comp
+L Switch:SW_Push SW3
+U 1 1 5DC9D0FB
+P 9300 8800
+F 0 "SW3" H 9300 9175 50  0000 C CNN
+F 1 "SW_Push" H 9300 9084 50  0000 C CNN
+F 2 "Button_Switch_THT:SW_PUSH_6mm" H 9300 9000 50  0001 C CNN
+F 3 "" H 9300 9000 50  0001 C CNN
+F 4 "Swich3" H 9300 8993 50  0000 C CNB "フィールド4"
+	1    9300 8800
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR09
+U 1 1 5D08DA4F
+P 4100 3700
+F 0 "#PWR09" H 4100 3450 50  0001 C CNN
+F 1 "GND" H 4105 3527 50  0000 C CNN
+F 2 "" H 4100 3700 50  0001 C CNN
+F 3 "" H 4100 3700 50  0001 C CNN
+	1    4100 3700
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4100 3700 4500 3700
+Wire Wire Line
+	5000 3700 5100 3700
+Text GLabel 5100 3700 2    50   Input ~ 0
+Line1
+Wire Wire Line
+	5000 3800 5100 3800
+Wire Wire Line
+	5000 4000 5100 4000
+Wire Wire Line
+	5000 4100 5100 4100
+Wire Wire Line
+	5000 4200 5100 4200
+Wire Wire Line
+	5000 4300 5100 4300
+Wire Wire Line
+	5000 4400 5100 4400
+Wire Wire Line
+	4500 4400 4400 4400
+Wire Wire Line
+	4500 4300 4400 4300
+Wire Wire Line
+	4500 4200 4400 4200
+Wire Wire Line
+	4500 4100 4400 4100
+Wire Wire Line
+	4500 4000 4400 4000
+Wire Wire Line
+	4500 3900 4400 3900
+Wire Wire Line
+	4500 3800 4400 3800
+Text GLabel 5100 3800 2    50   Input ~ 0
+Line3
+Text GLabel 5100 3900 2    50   Input ~ 0
+Line5
+Wire Wire Line
+	5100 3900 5000 3900
+Text GLabel 5100 4000 2    50   Input ~ 0
+Line7
+Text GLabel 5100 4100 2    50   Input ~ 0
+Line9
+Text GLabel 5100 4200 2    50   Input ~ 0
+Line11
+Text GLabel 5100 4300 2    50   Input ~ 0
+Line13
+Text GLabel 5100 4400 2    50   Input ~ 0
+Line15
+Text GLabel 4400 3800 0    50   Input ~ 0
+Line2
+Text GLabel 4400 3900 0    50   Input ~ 0
+Line4
+Text GLabel 4400 4000 0    50   Input ~ 0
+Line6
+Text GLabel 4400 4100 0    50   Input ~ 0
+Line8
+Text GLabel 4400 4200 0    50   Input ~ 0
+Line10
+Text GLabel 4400 4300 0    50   Input ~ 0
+Line12
+Text GLabel 4400 4400 0    50   Input ~ 0
+Line14
+Wire Wire Line
+	4500 4500 4050 4500
+$Comp
+L power:VCC #PWR08
+U 1 1 5D0AFDE5
+P 4050 4500
+F 0 "#PWR08" H 4050 4350 50  0001 C CNN
+F 1 "VCC" H 4067 4673 50  0000 C CNN
+F 2 "" H 4050 4500 50  0001 C CNN
+F 3 "" H 4050 4500 50  0001 C CNN
+	1    4050 4500
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6350 3700 6450 3700
+Wire Wire Line
+	6450 3800 6350 3800
+Wire Wire Line
+	6350 3900 6450 3900
+Wire Wire Line
+	6350 4000 6450 4000
+Wire Wire Line
+	6350 4100 6450 4100
+Wire Wire Line
+	6350 4200 6450 4200
+Wire Wire Line
+	6350 4300 6450 4300
+Wire Wire Line
+	6350 4400 6450 4400
+Wire Wire Line
+	6350 4500 6450 4500
+Wire Wire Line
+	6350 4600 6450 4600
+Wire Wire Line
+	6350 4700 6450 4700
+Wire Wire Line
+	6350 4800 6450 4800
+Wire Wire Line
+	6350 4900 6450 4900
+Wire Wire Line
+	6350 5000 6450 5000
+Wire Wire Line
+	6350 5100 6450 5100
+Text GLabel 6350 3700 0    50   Input ~ 0
+Line1
+Text GLabel 6350 3800 0    50   Input ~ 0
+Line2
+Text GLabel 6350 3900 0    50   Input ~ 0
+Line3
+Text GLabel 6350 4000 0    50   Input ~ 0
+Line4
+Text GLabel 6350 4200 0    50   Input ~ 0
+Line6
+Text GLabel 6350 4300 0    50   Input ~ 0
+Line7
+Text GLabel 6350 4400 0    50   Input ~ 0
+Line8
+Text GLabel 6350 4500 0    50   Input ~ 0
+Line9
+Text GLabel 6350 4600 0    50   Input ~ 0
+Line10
+Text GLabel 6350 4700 0    50   Input ~ 0
+Line11
+Text GLabel 6350 4800 0    50   Input ~ 0
+Line12
+Text GLabel 6350 4900 0    50   Input ~ 0
+Line13
+Text GLabel 6350 5000 0    50   Input ~ 0
+Line14
+Text GLabel 6350 5100 0    50   Input ~ 0
+Line15
+Text GLabel 6350 5200 0    50   Input ~ 0
+HOSOKUsensor
+Text GLabel 6350 4100 0    50   Input ~ 0
+Line5
+Wire Wire Line
+	6350 5200 6450 5200
+$Comp
+L power:GND #PWR05
+U 1 1 5D0D2985
+P 3700 4800
+F 0 "#PWR05" H 3700 4550 50  0001 C CNN
+F 1 "GND" H 3705 4627 50  0000 C CNN
+F 2 "" H 3700 4800 50  0001 C CNN
+F 3 "" H 3700 4800 50  0001 C CNN
+	1    3700 4800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4500 4900 4400 4900
+Text GLabel 4400 4900 0    50   Input ~ 0
+HOSOKUsensor
+Wire Wire Line
+	3700 4800 4500 4800
+$Comp
+L power:VCC #PWR011
+U 1 1 5D0E2507
+P 4250 5100
+F 0 "#PWR011" H 4250 4950 50  0001 C CNN
+F 1 "VCC" H 4267 5273 50  0000 C CNN
+F 2 "" H 4250 5100 50  0001 C CNN
+F 3 "" H 4250 5100 50  0001 C CNN
+	1    4250 5100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4350 5000 4350 5100
+Wire Wire Line
+	4350 5100 4250 5100
+Wire Wire Line
+	4350 5000 4500 5000
+Wire Wire Line
+	6450 6000 6350 6000
+$Comp
+L power:GND #PWR015
+U 1 1 5D0E8CE1
+P 6350 6000
+F 0 "#PWR015" H 6350 5750 50  0001 C CNN
+F 1 "GND" H 6355 5827 50  0000 C CNN
+F 2 "" H 6350 6000 50  0001 C CNN
+F 3 "" H 6350 6000 50  0001 C CNN
+	1    6350 6000
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6450 6400 6450 6500
+Connection ~ 6450 6500
+Wire Wire Line
+	6450 6500 6450 6600
+Wire Wire Line
+	6450 6500 6350 6500
+$Comp
+L power:VCC #PWR016
+U 1 1 5D0EF7CD
+P 6350 6500
+F 0 "#PWR016" H 6350 6350 50  0001 C CNN
+F 1 "VCC" H 6367 6673 50  0000 C CNN
+F 2 "" H 6350 6500 50  0001 C CNN
+F 3 "" H 6350 6500 50  0001 C CNN
+	1    6350 6500
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR012
+U 1 1 5D0F941F
+P 4300 6400
+F 0 "#PWR012" H 4300 6150 50  0001 C CNN
+F 1 "GND" H 4305 6227 50  0000 C CNN
+F 2 "" H 4300 6400 50  0001 C CNN
+F 3 "" H 4300 6400 50  0001 C CNN
+	1    4300 6400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4300 6400 4400 6400
+Wire Wire Line
+	10800 2300 10700 2300
+Wire Wire Line
+	10800 2400 10700 2400
+Wire Wire Line
+	10800 2500 10700 2500
+Wire Wire Line
+	10100 2300 10200 2300
+Wire Wire Line
+	10100 2400 10200 2400
+Wire Wire Line
+	10100 2500 10200 2500
+Text GLabel 10800 2300 2    50   Input ~ 0
+M1NA
+Text GLabel 10800 2400 2    50   Input ~ 0
+M1NB
+Text GLabel 10800 2500 2    50   Input ~ 0
+M1PWM
+Text GLabel 10100 2300 0    50   Input ~ 0
+M2NA
+Text GLabel 10100 2400 0    50   Input ~ 0
+M2NB
+Text GLabel 10100 2500 0    50   Input ~ 0
+M2PWM
+$Comp
+L power:VCC #PWR032
+U 1 1 5D147415
+P 10800 2200
+F 0 "#PWR032" H 10800 2050 50  0001 C CNN
+F 1 "VCC" H 10817 2373 50  0000 C CNN
+F 2 "" H 10800 2200 50  0001 C CNN
+F 3 "" H 10800 2200 50  0001 C CNN
+	1    10800 2200
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR030
+U 1 1 5D14AD84
+P 9750 2200
+F 0 "#PWR030" H 9750 1950 50  0001 C CNN
+F 1 "GND" H 9755 2027 50  0000 C CNN
+F 2 "" H 9750 2200 50  0001 C CNN
+F 3 "" H 9750 2200 50  0001 C CNN
+	1    9750 2200
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9750 2200 10200 2200
+Wire Wire Line
+	10800 2900 10700 2900
+Wire Wire Line
+	10800 3000 10700 3000
+Wire Wire Line
+	10800 3100 10700 3100
+Wire Wire Line
+	10800 3200 10700 3200
+Wire Wire Line
+	10100 3000 10200 3000
+Wire Wire Line
+	10100 3100 10200 3100
+Wire Wire Line
+	10100 3200 10200 3200
+Text GLabel 10800 3000 2    50   Input ~ 0
+M3NA
+Text GLabel 10800 3100 2    50   Input ~ 0
+M3NB
+Text GLabel 10800 3200 2    50   Input ~ 0
+M3PWM
+Text GLabel 10100 3000 0    50   Input ~ 0
+M4NA
+Text GLabel 10100 3100 0    50   Input ~ 0
+M4NB
+Text GLabel 10100 3200 0    50   Input ~ 0
+M4PWM
+$Comp
+L power:VCC #PWR033
+U 1 1 5D15BC22
+P 10800 2900
+F 0 "#PWR033" H 10800 2750 50  0001 C CNN
+F 1 "VCC" H 10817 3073 50  0000 C CNN
+F 2 "" H 10800 2900 50  0001 C CNN
+F 3 "" H 10800 2900 50  0001 C CNN
+	1    10800 2900
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR031
+U 1 1 5D15BC97
+P 9750 2900
+F 0 "#PWR031" H 9750 2650 50  0001 C CNN
+F 1 "GND" H 9755 2727 50  0000 C CNN
+F 2 "" H 9750 2900 50  0001 C CNN
+F 3 "" H 9750 2900 50  0001 C CNN
+	1    9750 2900
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10800 2200 10700 2200
+Wire Wire Line
+	9750 2900 10200 2900
+Wire Wire Line
+	9150 2400 9050 2400
+Wire Wire Line
+	9150 2500 9050 2500
+Wire Wire Line
+	9150 2600 9050 2600
+Wire Wire Line
+	9150 2700 9050 2700
+Wire Wire Line
+	9150 2800 9050 2800
+Wire Wire Line
+	9150 2900 9050 2900
+Wire Wire Line
+	9150 3000 9050 3000
+Wire Wire Line
+	9150 3100 9050 3100
+Wire Wire Line
+	9150 3200 9050 3200
+Wire Wire Line
+	9150 3300 9050 3300
+Wire Wire Line
+	9150 3400 9050 3400
+Wire Wire Line
+	9150 3500 9050 3500
+Wire Wire Line
+	9150 3600 9050 3600
+Wire Wire Line
+	9150 3700 9050 3700
+Wire Wire Line
+	9150 3800 9050 3800
+Wire Wire Line
+	9150 3900 9050 3900
+Wire Wire Line
+	9150 4000 9050 4000
+Wire Wire Line
+	9150 4100 9050 4100
+Wire Wire Line
+	9150 4200 9050 4200
+Wire Wire Line
+	9150 4300 9050 4300
+Wire Wire Line
+	9150 4400 9050 4400
+Wire Wire Line
+	9150 4500 9050 4500
+Wire Wire Line
+	9150 4600 9050 4600
+Wire Wire Line
+	9150 4700 9050 4700
+Wire Wire Line
+	9150 4800 9050 4800
+Wire Wire Line
+	9150 4900 9050 4900
+Wire Wire Line
+	9150 5000 9050 5000
+Wire Wire Line
+	9150 5100 9050 5100
+Wire Wire Line
+	9150 5200 9050 5200
+Wire Wire Line
+	9150 5300 9050 5300
+Wire Wire Line
+	9150 5400 9050 5400
+Wire Wire Line
+	9150 5500 9050 5500
+Wire Wire Line
+	9150 5600 9050 5600
+Wire Wire Line
+	9150 5700 9050 5700
+Wire Wire Line
+	9150 6000 9050 6000
+Wire Wire Line
+	9150 6100 9050 6100
+Wire Wire Line
+	9150 6200 9050 6200
+Wire Wire Line
+	9150 6300 9050 6300
+Wire Wire Line
+	9150 6400 9050 6400
+Wire Wire Line
+	9150 6500 9050 6500
+Wire Wire Line
+	9150 6600 9050 6600
+Wire Wire Line
+	9150 6700 9050 6700
+Text GLabel 9150 2400 2    50   Input ~ 0
+M1NA
+Text GLabel 9150 2500 2    50   Input ~ 0
+M1NB
+Text GLabel 9150 2600 2    50   Input ~ 0
+M1PWM
+Text GLabel 9150 2700 2    50   Input ~ 0
+M2NA
+Text GLabel 9150 2800 2    50   Input ~ 0
+M2NB
+Text GLabel 9150 2900 2    50   Input ~ 0
+M2PWM
+Text GLabel 9150 3000 2    50   Input ~ 0
+M3NA
+Text GLabel 9150 3100 2    50   Input ~ 0
+M3NB
+Text GLabel 9150 3200 2    50   Input ~ 0
+M3PWM
+Text GLabel 9150 3300 2    50   Input ~ 0
+M4NA
+Text GLabel 9150 3400 2    50   Input ~ 0
+M4NB
+Text GLabel 9150 3500 2    50   Input ~ 0
+M4PWM
+Text GLabel 9150 3600 2    50   Input ~ 0
+Ball1
+Text GLabel 9150 3700 2    50   Input ~ 0
+Ball2
+Text GLabel 9150 3800 2    50   Input ~ 0
+Ball3
+Text GLabel 9150 3900 2    50   Input ~ 0
+Ball4
+Text GLabel 9150 4000 2    50   Input ~ 0
+Ball5
+Text GLabel 9150 4100 2    50   Input ~ 0
+Ball6
+Text GLabel 9150 4200 2    50   Input ~ 0
+Ball7
+Text GLabel 9150 4300 2    50   Input ~ 0
+Ball8
+Text GLabel 9150 4400 2    50   Input ~ 0
+Ball9
+Text GLabel 9150 4500 2    50   Input ~ 0
+Ball10
+Text GLabel 9150 4600 2    50   Input ~ 0
+Ball11
+Text GLabel 9150 4700 2    50   Input ~ 0
+Ball12
+Text GLabel 9150 4800 2    50   Input ~ 0
+Ball13
+Text GLabel 9150 4900 2    50   Input ~ 0
+Ball14
+Text GLabel 9150 5000 2    50   Input ~ 0
+Ball15
+Text GLabel 9150 5100 2    50   Input ~ 0
+Ball16
+Text GLabel 9150 5200 2    50   Input ~ 0
+Trig_F
+Text GLabel 9150 5300 2    50   Input ~ 0
+Echo_F
+Text GLabel 9150 5400 2    50   Input ~ 0
+Trig_R
+Text GLabel 9150 5500 2    50   Input ~ 0
+Echo_R
+Text GLabel 9150 5600 2    50   Input ~ 0
+Trig_B
+Text GLabel 9150 5700 2    50   Input ~ 0
+Echo_B
+Text GLabel 9150 6000 2    50   Input ~ 0
+Trig_L
+Text GLabel 9150 6100 2    50   Input ~ 0
+Echo_L
+Text GLabel 9150 6200 2    50   Input ~ 0
+LED1
+Text GLabel 9150 6300 2    50   Input ~ 0
+LED2
+Text GLabel 9150 6400 2    50   Input ~ 0
+BallLED
+Text GLabel 9150 6500 2    50   Input ~ 0
+Swich1
+Text GLabel 9150 6600 2    50   Input ~ 0
+Swich2
+Text GLabel 9150 6700 2    50   Input ~ 0
+Swich3
+Wire Wire Line
+	1850 4350 1250 4350
+Wire Wire Line
+	1250 4350 1250 4750
+Connection ~ 1250 4350
+Wire Wire Line
+	1250 4350 850  4350
+Wire Wire Line
+	1250 4750 1850 4750
+Connection ~ 1250 4750
+Wire Wire Line
+	1250 4750 1250 5150
+Wire Wire Line
+	1250 5150 1850 5150
+Connection ~ 1250 5150
+Wire Wire Line
+	1250 5150 1250 5550
+Wire Wire Line
+	1250 5550 1850 5550
+Connection ~ 1250 5550
+Wire Wire Line
+	1250 5550 1250 5900
+Wire Wire Line
+	1250 5900 1850 5900
+Connection ~ 1250 5900
+Wire Wire Line
+	1250 5900 1250 6300
+Wire Wire Line
+	1250 6300 1850 6300
+Connection ~ 1250 6300
+Wire Wire Line
+	1250 6300 1250 6700
+Wire Wire Line
+	1250 6700 1850 6700
+Connection ~ 1250 6700
+Wire Wire Line
+	1250 6700 1250 7100
+Wire Wire Line
+	1250 7100 1850 7100
+Connection ~ 1250 7100
+Wire Wire Line
+	1250 7100 1250 7500
+Wire Wire Line
+	1250 7500 1850 7500
+Connection ~ 1250 7500
+Wire Wire Line
+	1250 7500 1250 7900
+Wire Wire Line
+	1250 7900 1850 7900
+Connection ~ 1250 7900
+Wire Wire Line
+	1250 7900 1250 8300
+Wire Wire Line
+	1250 8300 1850 8300
+Connection ~ 1250 8300
+Wire Wire Line
+	1250 8300 1250 8700
+Wire Wire Line
+	1250 8700 1850 8700
+Connection ~ 1250 8700
+Wire Wire Line
+	1250 8700 1250 9050
+Wire Wire Line
+	1250 9050 1850 9050
+Connection ~ 1250 9050
+Wire Wire Line
+	1250 9050 1250 9450
+Wire Wire Line
+	1250 9450 1850 9450
+Connection ~ 1250 9450
+Wire Wire Line
+	1250 9450 1250 9850
+Wire Wire Line
+	1250 9850 1850 9850
+Connection ~ 1250 9850
+Wire Wire Line
+	1250 9850 1250 10250
+Wire Wire Line
+	1250 10250 1850 10250
+$Comp
+L power:VCC #PWR01
+U 1 1 5D28E635
+P 850 4350
+F 0 "#PWR01" H 850 4200 50  0001 C CNN
+F 1 "VCC" H 867 4523 50  0000 C CNN
+F 2 "" H 850 4350 50  0001 C CNN
+F 3 "" H 850 4350 50  0001 C CNN
+	1    850  4350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1850 4450 1850 4400
+Wire Wire Line
+	1850 4400 2200 4400
+Wire Wire Line
+	2200 4400 2200 4800
+Wire Wire Line
+	1850 4850 1850 4800
+Wire Wire Line
+	1850 4800 2200 4800
+Connection ~ 2200 4800
+Wire Wire Line
+	2200 4800 2200 5200
+Wire Wire Line
+	1850 5250 1850 5200
+Wire Wire Line
+	1850 5200 2200 5200
+Connection ~ 2200 5200
+Wire Wire Line
+	2200 5200 2200 5600
+Wire Wire Line
+	1850 5650 1850 5600
+Wire Wire Line
+	1850 5600 2200 5600
+Connection ~ 2200 5600
+Wire Wire Line
+	2200 5600 2200 5950
+Wire Wire Line
+	1850 6000 1850 5950
+Wire Wire Line
+	1850 5950 2200 5950
+Connection ~ 2200 5950
+Wire Wire Line
+	2200 5950 2200 6350
+Wire Wire Line
+	1850 6400 1850 6350
+Wire Wire Line
+	1850 6350 2200 6350
+Connection ~ 2200 6350
+Wire Wire Line
+	2200 6350 2200 6750
+Wire Wire Line
+	1850 6800 1850 6750
+Wire Wire Line
+	1850 6750 2200 6750
+Connection ~ 2200 6750
+Wire Wire Line
+	2200 6750 2200 7150
+Wire Wire Line
+	1850 7200 1850 7150
+Wire Wire Line
+	1850 7150 2200 7150
+Connection ~ 2200 7150
+Wire Wire Line
+	2200 7150 2200 7550
+Wire Wire Line
+	1850 7600 1850 7550
+Wire Wire Line
+	1850 7550 2200 7550
+Connection ~ 2200 7550
+Wire Wire Line
+	2200 7550 2200 7950
+Wire Wire Line
+	1850 8000 1850 7950
+Wire Wire Line
+	1850 7950 2200 7950
+Connection ~ 2200 7950
+Wire Wire Line
+	2200 7950 2200 8350
+Wire Wire Line
+	1850 8400 1850 8350
+Wire Wire Line
+	1850 8350 2200 8350
+Connection ~ 2200 8350
+Wire Wire Line
+	2200 8350 2200 8750
+Wire Wire Line
+	1850 8800 1850 8750
+Wire Wire Line
+	1850 8750 2200 8750
+Connection ~ 2200 8750
+Wire Wire Line
+	2200 8750 2200 9100
+Wire Wire Line
+	1850 9150 1850 9100
+Wire Wire Line
+	1850 9100 2200 9100
+Connection ~ 2200 9100
+Wire Wire Line
+	2200 9100 2200 9500
+Wire Wire Line
+	1850 9550 1850 9500
+Wire Wire Line
+	1850 9500 2200 9500
+Connection ~ 2200 9500
+Wire Wire Line
+	2200 9500 2200 9900
+Wire Wire Line
+	1850 9950 1850 9900
+Wire Wire Line
+	1850 9900 2200 9900
+Connection ~ 2200 9900
+Wire Wire Line
+	2200 9900 2200 10300
+Wire Wire Line
+	1850 10350 1850 10300
+Wire Wire Line
+	1850 10300 2200 10300
+$Comp
+L power:GND #PWR04
+U 1 1 5D413A8C
+P 2350 4400
+F 0 "#PWR04" H 2350 4150 50  0001 C CNN
+F 1 "GND" H 2355 4227 50  0000 C CNN
+F 2 "" H 2350 4400 50  0001 C CNN
+F 3 "" H 2350 4400 50  0001 C CNN
+	1    2350 4400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2200 4400 2350 4400
+Connection ~ 2200 4400
+Wire Wire Line
+	1750 4550 1850 4550
+Wire Wire Line
+	1750 4950 1850 4950
+Wire Wire Line
+	1750 5350 1850 5350
+Wire Wire Line
+	1750 6100 1850 6100
+Wire Wire Line
+	1750 6500 1850 6500
+Wire Wire Line
+	1750 6900 1850 6900
+Wire Wire Line
+	1750 7300 1850 7300
+Wire Wire Line
+	1750 7700 1850 7700
+Wire Wire Line
+	1750 8100 1850 8100
+Wire Wire Line
+	1750 8500 1850 8500
+Wire Wire Line
+	1750 8900 1850 8900
+Wire Wire Line
+	1750 9250 1850 9250
+Wire Wire Line
+	1750 9650 1850 9650
+Wire Wire Line
+	1750 10050 1850 10050
+Wire Wire Line
+	1750 10450 1850 10450
+Text GLabel 1750 4550 0    50   Input ~ 0
+Ball1
+Text GLabel 1750 4950 0    50   Input ~ 0
+Ball2
+Text GLabel 1750 5350 0    50   Input ~ 0
+Ball3
+Text GLabel 1750 5750 0    50   Input ~ 0
+Ball4
+Text GLabel 1750 6100 0    50   Input ~ 0
+Ball5
+Wire Wire Line
+	1750 5750 1850 5750
+Text GLabel 1750 6500 0    50   Input ~ 0
+Ball6
+Text GLabel 1750 6900 0    50   Input ~ 0
+Ball7
+Text GLabel 1750 7300 0    50   Input ~ 0
+Ball8
+Text GLabel 1750 7700 0    50   Input ~ 0
+Ball9
+Text GLabel 1750 8100 0    50   Input ~ 0
+Ball10
+Text GLabel 1750 8500 0    50   Input ~ 0
+Ball11
+Text GLabel 1750 8900 0    50   Input ~ 0
+Ball12
+Text GLabel 1750 9250 0    50   Input ~ 0
+Ball13
+Text GLabel 1750 9650 0    50   Input ~ 0
+Ball14
+Text GLabel 1750 10050 0    50   Input ~ 0
+Ball15
+Text GLabel 1750 10450 0    50   Input ~ 0
+Ball16
+Wire Wire Line
+	12650 2100 12650 2300
+Wire Wire Line
+	13100 2300 12650 2300
+Connection ~ 12650 2300
+Wire Wire Line
+	12650 2300 12650 2950
+Wire Wire Line
+	13100 2950 12650 2950
+Connection ~ 12650 2950
+Wire Wire Line
+	12650 2950 12650 3600
+Wire Wire Line
+	13100 3600 12650 3600
+Connection ~ 12650 3600
+Wire Wire Line
+	12650 3600 12650 4250
+Wire Wire Line
+	13100 4250 12650 4250
+$Comp
+L power:VCC #PWR035
+U 1 1 5D648B26
+P 12650 2100
+F 0 "#PWR035" H 12650 1950 50  0001 C CNN
+F 1 "VCC" H 12667 2273 50  0000 C CNN
+F 2 "" H 12650 2100 50  0001 C CNN
+F 3 "" H 12650 2100 50  0001 C CNN
+	1    12650 2100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	13100 2600 13100 2650
+Wire Wire Line
+	13100 2650 13800 2650
+Wire Wire Line
+	13800 2650 13800 3300
+Wire Wire Line
+	13100 3250 13100 3300
+Wire Wire Line
+	13100 3300 13800 3300
+Connection ~ 13800 3300
+Wire Wire Line
+	13800 3300 13800 3950
+Wire Wire Line
+	13100 3900 13100 3950
+Wire Wire Line
+	13100 3950 13800 3950
+Connection ~ 13800 3950
+Wire Wire Line
+	13800 3950 13800 4600
+Wire Wire Line
+	13100 4550 13100 4600
+Wire Wire Line
+	13100 4600 13800 4600
+Connection ~ 13800 4600
+Wire Wire Line
+	13800 4600 13800 4800
+$Comp
+L power:GND #PWR036
+U 1 1 5D6B3C77
+P 13800 4800
+F 0 "#PWR036" H 13800 4550 50  0001 C CNN
+F 1 "GND" H 13805 4627 50  0000 C CNN
+F 2 "" H 13800 4800 50  0001 C CNN
+F 3 "" H 13800 4800 50  0001 C CNN
+	1    13800 4800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	13000 2400 13100 2400
+Wire Wire Line
+	13000 2500 13100 2500
+Wire Wire Line
+	13000 3050 13100 3050
+Wire Wire Line
+	13000 3150 13100 3150
+Wire Wire Line
+	13000 3700 13100 3700
+Wire Wire Line
+	13000 3800 13100 3800
+Wire Wire Line
+	13000 4350 13100 4350
+Wire Wire Line
+	13000 4450 13100 4450
+Text GLabel 13000 2400 0    50   Input ~ 0
+Trig_F
+Text GLabel 13000 2500 0    50   Input ~ 0
+Echo_F
+Text GLabel 13000 3050 0    50   Input ~ 0
+Trig_R
+Text GLabel 13000 3150 0    50   Input ~ 0
+Echo_R
+Text GLabel 13000 3700 0    50   Input ~ 0
+Trig_B
+Text GLabel 13000 3800 0    50   Input ~ 0
+Echo_B
+Text GLabel 13000 4350 0    50   Input ~ 0
+Trig_L
+Text GLabel 13000 4450 0    50   Input ~ 0
+Echo_L
+Wire Wire Line
+	9500 7400 9650 7400
+Wire Wire Line
+	9650 7400 9650 7450
+$Comp
+L power:GND #PWR027
+U 1 1 5D7DE537
+P 9650 7750
+F 0 "#PWR027" H 9650 7500 50  0001 C CNN
+F 1 "GND" H 9655 7577 50  0000 C CNN
+F 2 "" H 9650 7750 50  0001 C CNN
+F 3 "" H 9650 7750 50  0001 C CNN
+	1    9650 7750
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR028
+U 1 1 5D7DE5C0
+P 9650 8500
+F 0 "#PWR028" H 9650 8250 50  0001 C CNN
+F 1 "GND" H 9655 8327 50  0000 C CNN
+F 2 "" H 9650 8500 50  0001 C CNN
+F 3 "" H 9650 8500 50  0001 C CNN
+	1    9650 8500
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR029
+U 1 1 5D7EF4F6
+P 9650 9200
+F 0 "#PWR029" H 9650 8950 50  0001 C CNN
+F 1 "GND" H 9655 9027 50  0000 C CNN
+F 2 "" H 9650 9200 50  0001 C CNN
+F 3 "" H 9650 9200 50  0001 C CNN
+	1    9650 9200
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9650 7650 9650 7750
+Wire Wire Line
+	9650 8350 9650 8500
+Wire Wire Line
+	9650 9050 9650 9200
+Wire Wire Line
+	9650 7400 9750 7400
+Connection ~ 9650 7400
+Text GLabel 9750 7400 2    50   Input ~ 0
+Swich1
+Wire Wire Line
+	9500 8100 9650 8100
+Wire Wire Line
+	9650 8100 9650 8150
+Wire Wire Line
+	9500 8800 9650 8800
+Wire Wire Line
+	9650 8800 9650 8850
+Wire Wire Line
+	9000 7400 9100 7400
+Wire Wire Line
+	9000 8100 9100 8100
+Wire Wire Line
+	9000 8800 9100 8800
+Wire Wire Line
+	9650 8100 9750 8100
+Connection ~ 9650 8100
+Wire Wire Line
+	9650 8800 9750 8800
+Connection ~ 9650 8800
+Text GLabel 9750 8100 2    50   Input ~ 0
+Swich2
+Text GLabel 9750 8800 2    50   Input ~ 0
+Swich3
+$Comp
+L power:VCC #PWR022
+U 1 1 5D8C3151
+P 9000 7400
+F 0 "#PWR022" H 9000 7250 50  0001 C CNN
+F 1 "VCC" H 9017 7573 50  0000 C CNN
+F 2 "" H 9000 7400 50  0001 C CNN
+F 3 "" H 9000 7400 50  0001 C CNN
+	1    9000 7400
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:VCC #PWR023
+U 1 1 5D8C31C6
+P 9000 8100
+F 0 "#PWR023" H 9000 7950 50  0001 C CNN
+F 1 "VCC" H 9017 8273 50  0000 C CNN
+F 2 "" H 9000 8100 50  0001 C CNN
+F 3 "" H 9000 8100 50  0001 C CNN
+	1    9000 8100
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:VCC #PWR024
+U 1 1 5D8C3234
+P 9000 8800
+F 0 "#PWR024" H 9000 8650 50  0001 C CNN
+F 1 "VCC" H 9017 8973 50  0000 C CNN
+F 2 "" H 9000 8800 50  0001 C CNN
+F 3 "" H 9000 8800 50  0001 C CNN
+	1    9000 8800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	11900 7100 11900 7400
+Connection ~ 11900 7400
+Wire Wire Line
+	11900 7400 11900 7600
+Wire Wire Line
+	11900 7100 11800 7100
+$Comp
+L power:GND #PWR034
+U 1 1 5D8E8972
+P 11800 7100
+F 0 "#PWR034" H 11800 6850 50  0001 C CNN
+F 1 "GND" H 11805 6927 50  0000 C CNN
+F 2 "" H 11800 7100 50  0001 C CNN
+F 3 "" H 11800 7100 50  0001 C CNN
+	1    11800 7100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	12200 7100 12300 7100
+Wire Wire Line
+	12200 7400 12300 7400
+Wire Wire Line
+	12200 7600 12300 7600
+Text GLabel 12300 7100 2    50   Input ~ 0
+BallLED
+Text GLabel 12300 7400 2    50   Input ~ 0
+LED2
+Text GLabel 12300 7600 2    50   Input ~ 0
+LED1
+Wire Wire Line
+	1450 2300 1350 2300
+Wire Wire Line
+	1450 2400 1350 2400
+Text GLabel 1350 2300 0    50   Input ~ 0
+XbeeTX,ArduinoRX
+Text GLabel 1350 2400 0    50   Input ~ 0
+XbeeRX,ArduinoTX
+Wire Wire Line
+	1350 3100 1450 3100
+$Comp
+L power:GND #PWR03
+U 1 1 5C735C81
+P 1350 3100
+F 0 "#PWR03" H 1350 2850 50  0001 C CNN
+F 1 "GND" H 1355 2927 50  0000 C CNN
+F 2 "" H 1350 3100 50  0001 C CNN
+F 3 "" H 1350 3100 50  0001 C CNN
+	1    1350 3100
+	1    0    0    -1  
+$EndComp
+NoConn ~ 2650 3100
+Text GLabel 6350 2600 0    50   Input ~ 0
+XbeeTX,ArduinoRX
+Text GLabel 6350 2700 0    50   Input ~ 0
+XbeeRX,ArduinoTX
+$Comp
+L power:+3.3V #PWR014
+U 1 1 5C75EFBD
+P 6050 6300
+F 0 "#PWR014" H 6050 6150 50  0001 C CNN
+F 1 "+3.3V" H 6065 6473 50  0000 C CNN
+F 2 "" H 6050 6300 50  0001 C CNN
+F 3 "" H 6050 6300 50  0001 C CNN
+	1    6050 6300
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6050 6300 6450 6300
+$Comp
+L power:+3.3V #PWR02
+U 1 1 5C77387C
+P 1200 2200
+F 0 "#PWR02" H 1200 2050 50  0001 C CNN
+F 1 "+3.3V" H 1215 2373 50  0000 C CNN
+F 2 "" H 1200 2200 50  0001 C CNN
+F 3 "" H 1200 2200 50  0001 C CNN
+	1    1200 2200
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1200 2200 1450 2200
+$Comp
+L power:VCC #PWR013
+U 1 1 5C80A81F
+P 4400 2600
+F 0 "#PWR013" H 4400 2450 50  0001 C CNN
+F 1 "VCC" H 4417 2773 50  0000 C CNN
+F 2 "" H 4400 2600 50  0001 C CNN
+F 3 "" H 4400 2600 50  0001 C CNN
+	1    4400 2600
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4400 2600 4500 2600
+Wire Wire Line
+	4400 2800 4500 2800
+Wire Wire Line
+	4400 2900 4500 2900
+NoConn ~ 4500 3000
+NoConn ~ 4500 3100
+NoConn ~ 4500 3200
+NoConn ~ 4500 3300
+$Comp
+L power:GND #PWR07
+U 1 1 5C8B3F0A
+P 3900 2700
+F 0 "#PWR07" H 3900 2450 50  0001 C CNN
+F 1 "GND" H 3905 2527 50  0000 C CNN
+F 2 "" H 3900 2700 50  0001 C CNN
+F 3 "" H 3900 2700 50  0001 C CNN
+	1    3900 2700
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3900 2700 4500 2700
+Text GLabel 4400 2800 0    50   Input ~ 0
+GyroSCL
+Text GLabel 4400 2900 0    50   Input ~ 0
+GyroSDA
+Text GLabel 6350 3400 0    50   Input ~ 0
+GyroSDA
+Text GLabel 6350 3500 0    50   Input ~ 0
+GyroSCL
+Wire Wire Line
+	4400 2000 4500 2000
+Wire Wire Line
+	4400 2100 4500 2100
+Wire Wire Line
+	4400 2200 4500 2200
+$Comp
+L power:GND #PWR06
+U 1 1 5C937F07
+P 3750 1900
+F 0 "#PWR06" H 3750 1650 50  0001 C CNN
+F 1 "GND" H 3755 1727 50  0000 C CNN
+F 2 "" H 3750 1900 50  0001 C CNN
+F 3 "" H 3750 1900 50  0001 C CNN
+	1    3750 1900
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:VCC #PWR010
+U 1 1 5C937F7C
+P 4200 2300
+F 0 "#PWR010" H 4200 2150 50  0001 C CNN
+F 1 "VCC" H 4217 2473 50  0000 C CNN
+F 2 "" H 4200 2300 50  0001 C CNN
+F 3 "" H 4200 2300 50  0001 C CNN
+	1    4200 2300
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4400 2200 4400 2300
+Wire Wire Line
+	4400 2300 4200 2300
+Wire Wire Line
+	3750 1900 4500 1900
+Text GLabel 4400 2000 0    50   Input ~ 0
+KanshiSDA
+Text GLabel 4400 2100 0    50   Input ~ 0
+KanshiSCL
+Text GLabel 6350 3200 0    50   Input ~ 0
+KanshiSDA
+Text GLabel 6350 3300 0    50   Input ~ 0
+KanshiSCL
+Wire Wire Line
+	6350 3500 6450 3500
+Wire Wire Line
+	6350 3400 6450 3400
+Wire Wire Line
+	6350 3300 6450 3300
+Wire Wire Line
+	6350 3200 6450 3200
+Wire Wire Line
+	6350 2700 6450 2700
+Wire Wire Line
+	6350 2600 6450 2600
+NoConn ~ 6450 2400
+NoConn ~ 6450 2500
+NoConn ~ 6450 2800
+NoConn ~ 6450 2900
+NoConn ~ 6450 3000
+NoConn ~ 6450 3100
+$Comp
+L Connector_Generic:Conn_02x05_Odd_Even J22
+U 1 1 5CAC94B0
+P 9000 1200
+F 0 "J22" H 9050 1617 50  0000 C CNN
+F 1 "Conn_02x05_Odd_Even" H 9050 1526 50  0000 C CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical" H 9000 1200 50  0001 C CNN
+F 3 "~" H 9000 1200 50  0001 C CNN
+	1    9000 1200
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9300 1000 9400 1000
+Wire Wire Line
+	9400 1100 9300 1100
+Wire Wire Line
+	9400 1200 9300 1200
+Wire Wire Line
+	8700 1000 8800 1000
+Wire Wire Line
+	8700 1100 8800 1100
+Wire Wire Line
+	8700 1200 8800 1200
+NoConn ~ 9300 1300
+NoConn ~ 9300 1400
+NoConn ~ 8800 1300
+NoConn ~ 8800 1400
+Text GLabel 8700 1000 0    50   Input ~ 0
+MISO
+Text GLabel 7500 1800 1    50   Input ~ 0
+MISO
+Text GLabel 9400 1100 2    50   Input ~ 0
+MOSI
+Text GLabel 7600 1800 1    50   Input ~ 0
+MOSI
+Text GLabel 8700 1100 0    50   Input ~ 0
+SCK
+Text GLabel 7700 1800 1    50   Input ~ 0
+SCK
+Text GLabel 8700 1200 0    50   Input ~ 0
+RESET
+Text GLabel 8000 1800 1    50   Input ~ 0
+RESET
+$Comp
+L power:VCC #PWR025
+U 1 1 5CBC2356
+P 9400 1000
+F 0 "#PWR025" H 9400 850 50  0001 C CNN
+F 1 "VCC" H 9417 1173 50  0000 C CNN
+F 2 "" H 9400 1000 50  0001 C CNN
+F 3 "" H 9400 1000 50  0001 C CNN
+	1    9400 1000
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR026
+U 1 1 5CBC23CB
+P 9400 1200
+F 0 "#PWR026" H 9400 950 50  0001 C CNN
+F 1 "GND" H 9405 1027 50  0000 C CNN
+F 2 "" H 9400 1200 50  0001 C CNN
+F 3 "" H 9400 1200 50  0001 C CNN
+	1    9400 1200
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8000 1800 8000 1950
+Wire Wire Line
+	7700 1800 7700 1950
+Wire Wire Line
+	7600 1800 7600 1950
+Wire Wire Line
+	7500 1800 7500 1950
+Wire Wire Line
+	7800 1950 7800 1800
+$Comp
+L power:VCC #PWR020
+U 1 1 5CC73400
+P 7800 1800
+F 0 "#PWR020" H 7800 1650 50  0001 C CNN
+F 1 "VCC" H 7817 1973 50  0000 C CNN
+F 2 "" H 7800 1800 50  0001 C CNN
+F 3 "" H 7800 1800 50  0001 C CNN
+	1    7800 1800
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR021
+U 1 1 5CC8CD63
+P 8200 1800
+F 0 "#PWR021" H 8200 1550 50  0001 C CNN
+F 1 "GND" H 8205 1627 50  0000 C CNN
+F 2 "" H 8200 1800 50  0001 C CNN
+F 3 "" H 8200 1800 50  0001 C CNN
+	1    8200 1800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7900 1500 8200 1500
+Wire Wire Line
+	8200 1500 8200 1800
+Wire Wire Line
+	7900 1500 7900 1950
+$Comp
+L power:PWR_FLAG #FLG01
+U 1 1 5CCA6FFF
+P 6400 8150
+F 0 "#FLG01" H 6400 8225 50  0001 C CNN
+F 1 "PWR_FLAG" H 6400 8324 50  0000 C CNN
+F 2 "" H 6400 8150 50  0001 C CNN
+F 3 "~" H 6400 8150 50  0001 C CNN
+	1    6400 8150
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:PWR_FLAG #FLG02
+U 1 1 5CCA70FA
+P 6650 8150
+F 0 "#FLG02" H 6650 8225 50  0001 C CNN
+F 1 "PWR_FLAG" H 6650 8324 50  0000 C CNN
+F 2 "" H 6650 8150 50  0001 C CNN
+F 3 "~" H 6650 8150 50  0001 C CNN
+	1    6650 8150
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:PWR_FLAG #FLG03
+U 1 1 5CCC0E9F
+P 6950 8150
+F 0 "#FLG03" H 6950 8225 50  0001 C CNN
+F 1 "PWR_FLAG" H 6950 8324 50  0000 C CNN
+F 2 "" H 6950 8150 50  0001 C CNN
+F 3 "~" H 6950 8150 50  0001 C CNN
+	1    6950 8150
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:VCC #PWR017
+U 1 1 5CD28548
+P 6400 8400
+F 0 "#PWR017" H 6400 8250 50  0001 C CNN
+F 1 "VCC" H 6417 8573 50  0000 C CNN
+F 2 "" H 6400 8400 50  0001 C CNN
+F 3 "" H 6400 8400 50  0001 C CNN
+	1    6400 8400
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR018
+U 1 1 5CD2862D
+P 6650 8400
+F 0 "#PWR018" H 6650 8150 50  0001 C CNN
+F 1 "GND" H 6655 8227 50  0000 C CNN
+F 2 "" H 6650 8400 50  0001 C CNN
+F 3 "" H 6650 8400 50  0001 C CNN
+	1    6650 8400
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+3.3V #PWR019
+U 1 1 5CD286A2
+P 6950 8400
+F 0 "#PWR019" H 6950 8250 50  0001 C CNN
+F 1 "+3.3V" H 6965 8573 50  0000 C CNN
+F 2 "" H 6950 8400 50  0001 C CNN
+F 3 "" H 6950 8400 50  0001 C CNN
+	1    6950 8400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6400 8150 6300 8150
+Wire Wire Line
+	6300 8150 6300 8400
+Wire Wire Line
+	6300 8400 6400 8400
+Wire Wire Line
+	6650 8150 6650 8400
+Wire Wire Line
+	6950 8150 7050 8150
+Wire Wire Line
+	7050 8150 7050 8400
+Wire Wire Line
+	7050 8400 6950 8400
+NoConn ~ 6450 5300
+NoConn ~ 6450 5500
+NoConn ~ 6450 5600
+Wire Wire Line
+	6450 6700 6350 6700
+$Comp
+L power:+9V #PWR038
+U 1 1 5CE33D1A
+P 6350 6700
+F 0 "#PWR038" H 6350 6550 50  0001 C CNN
+F 1 "+9V" H 6365 6873 50  0000 C CNN
+F 2 "" H 6350 6700 50  0001 C CNN
+F 3 "" H 6350 6700 50  0001 C CNN
+	1    6350 6700
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+9V #PWR037
+U 1 1 5CE33E02
+P 4550 6800
+F 0 "#PWR037" H 4550 6650 50  0001 C CNN
+F 1 "+9V" H 4565 6973 50  0000 C CNN
+F 2 "" H 4550 6800 50  0001 C CNN
+F 3 "" H 4550 6800 50  0001 C CNN
+	1    4550 6800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4400 6500 4400 6800
+$Comp
+L power:PWR_FLAG #FLG04
+U 1 1 5CE4F235
+P 7400 8150
+F 0 "#FLG04" H 7400 8225 50  0001 C CNN
+F 1 "PWR_FLAG" H 7400 8324 50  0000 C CNN
+F 2 "" H 7400 8150 50  0001 C CNN
+F 3 "~" H 7400 8150 50  0001 C CNN
+	1    7400 8150
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+9V #PWR039
+U 1 1 5CE4F2AA
+P 7400 8400
+F 0 "#PWR039" H 7400 8250 50  0001 C CNN
+F 1 "+9V" H 7415 8573 50  0000 C CNN
+F 2 "" H 7400 8400 50  0001 C CNN
+F 3 "" H 7400 8400 50  0001 C CNN
+	1    7400 8400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7400 8150 7500 8150
+Wire Wire Line
+	7500 8150 7500 8400
+Wire Wire Line
+	7500 8400 7400 8400
+$Comp
+L Connector_Generic:Conn_01x02 J25
+U 1 1 5CE88728
+P 12150 7100
+F 0 "J25" H 12230 7092 50  0000 L CNN
+F 1 "Conn_01x02" H 12230 7001 50  0000 L CNN
+F 2 "Connector_JST:JST_XH_B02B-XH-A_1x02_P2.50mm_Vertical" H 12150 7100 50  0001 C CNN
+F 3 "~" H 12150 7100 50  0001 C CNN
+	1    12150 7100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	12200 7100 12200 7250
+Wire Wire Line
+	12200 7250 11950 7250
+Wire Wire Line
+	11950 7250 11950 7200
+Wire Wire Line
+	11950 7100 11900 7100
+Connection ~ 11900 7100
+$Comp
+L Switch:SW_DIP_x01 SW4
+U 1 1 5CEDC3FA
+P 4500 7100
+F 0 "SW4" H 4500 7367 50  0000 C CNN
+F 1 "SW_DIP_x01" H 4500 7276 50  0000 C CNN
+F 2 "Button_Switch_THT:SW_CuK_OS102011MA1QN1_SPDT_Angled" H 4500 7100 50  0001 C CNN
+F 3 "" H 4500 7100 50  0001 C CNN
+	1    4500 7100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4400 6800 4200 6800
+Wire Wire Line
+	4200 6800 4200 7100
+Wire Wire Line
+	4550 6800 4800 6800
+Wire Wire Line
+	4800 6800 4800 7100
+$EndSCHEMATC

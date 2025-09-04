@@ -1,0 +1,30 @@
+EESchema Schematic File Version 4
+EELAYER 29 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L mega_pro_embed_ch340g___atmega2:MEGA_PRO_EMBED_CH340G___ATMEGA2 U1
+U 1 1 6278FB91
+P 4950 3550
+F 0 "U1" H 4950 6217 50  0000 C CNN
+F 1 "MEGA_PRO_EMBED_CH340G___ATMEGA2" H 4950 6126 50  0000 C CNN
+F 2 "MEGA:MODULE_MEGA_PRO_EMBED_CH340G___ATMEGA2560" H 4950 3550 50  0001 L BNN
+F 3 "" H 4950 3550 50  0001 L BNN
+F 4 "12/May/2017" H 4950 3550 50  0001 L BNN "PARTREV"
+F 5 "Robotdyn" H 4950 3550 50  0001 L BNN "MANUFACTURER"
+F 6 "Manufacturer Recommendations" H 4950 3550 50  0001 L BNN "STANDARD"
+	1    4950 3550
+	1    0    0    -1  
+$EndComp
+$EndSCHEMATC

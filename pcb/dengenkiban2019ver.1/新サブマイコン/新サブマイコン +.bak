@@ -1,0 +1,556 @@
+EESchema Schematic File Version 4
+LIBS:新サブマイコン +-cache
+EELAYER 29 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+Wire Wire Line
+	4950 3150 4950 2050
+Wire Wire Line
+	4050 3550 5050 2150
+$Comp
+L Device:R R1
+U 1 1 5E6F2E58
+P 3900 1900
+F 0 "R1" H 3970 1946 50  0000 L CNN
+F 1 "R" H 3970 1855 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 3830 1900 50  0001 C CNN
+F 3 "~" H 3900 1900 50  0001 C CNN
+	1    3900 1900
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3900 1750 4250 1700
+Wire Wire Line
+	4850 2300 4700 2300
+Wire Wire Line
+	4200 2050 3900 2050
+Wire Wire Line
+	4700 2300 4700 2250
+$Comp
+L Connector_Generic:Conn_01x03 J3
+U 1 1 5E526F62
+P 7250 1250
+F 0 "J3" H 7330 1292 50  0000 L CNN
+F 1 "Conn_01x03" H 7330 1201 50  0000 L CNN
+F 2 "Connector_JST:JST_XH_B3B-XH-AM_1x03_P2.50mm_Vertical" H 7250 1250 50  0001 C CNN
+F 3 "~" H 7250 1250 50  0001 C CNN
+	1    7250 1250
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J4
+U 1 1 5E53AED1
+P 7250 1550
+F 0 "J4" H 7330 1592 50  0000 L CNN
+F 1 "Conn_01x03" H 7330 1501 50  0000 L CNN
+F 2 "Connector_JST:JST_XH_B3B-XH-AM_1x03_P2.50mm_Vertical" H 7250 1550 50  0001 C CNN
+F 3 "~" H 7250 1550 50  0001 C CNN
+	1    7250 1550
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J5
+U 1 1 5E53CB25
+P 7250 1900
+F 0 "J5" H 7330 1942 50  0000 L CNN
+F 1 "Conn_01x03" H 7330 1851 50  0000 L CNN
+F 2 "Connector_JST:JST_XH_B3B-XH-AM_1x03_P2.50mm_Vertical" H 7250 1900 50  0001 C CNN
+F 3 "~" H 7250 1900 50  0001 C CNN
+	1    7250 1900
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+5V #PWR0101
+U 1 1 5E543023
+P 6100 1100
+F 0 "#PWR0101" H 6100 950 50  0001 C CNN
+F 1 "+5V" H 6115 1273 50  0000 C CNN
+F 2 "" H 6100 1100 50  0001 C CNN
+F 3 "" H 6100 1100 50  0001 C CNN
+	1    6100 1100
+	-1   0    0    1   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J6
+U 1 1 5E548F1B
+P 7250 2300
+F 0 "J6" H 7330 2342 50  0000 L CNN
+F 1 "Conn_01x03" H 7330 2251 50  0000 L CNN
+F 2 "Connector_JST:JST_XH_B3B-XH-AM_1x03_P2.50mm_Vertical" H 7250 2300 50  0001 C CNN
+F 3 "~" H 7250 2300 50  0001 C CNN
+	1    7250 2300
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J7
+U 1 1 5E55BDB1
+P 7250 2650
+F 0 "J7" H 7330 2692 50  0000 L CNN
+F 1 "Conn_01x03" H 7330 2601 50  0000 L CNN
+F 2 "Connector_JST:JST_XH_B3B-XH-AM_1x03_P2.50mm_Vertical" H 7250 2650 50  0001 C CNN
+F 3 "~" H 7250 2650 50  0001 C CNN
+	1    7250 2650
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J8
+U 1 1 5E572BA5
+P 7250 3050
+F 0 "J8" H 7330 3092 50  0000 L CNN
+F 1 "Conn_01x03" H 7330 3001 50  0000 L CNN
+F 2 "Connector_JST:JST_XH_B3B-XH-AM_1x03_P2.50mm_Vertical" H 7250 3050 50  0001 C CNN
+F 3 "~" H 7250 3050 50  0001 C CNN
+	1    7250 3050
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J9
+U 1 1 5E578162
+P 7250 3400
+F 0 "J9" H 7330 3442 50  0000 L CNN
+F 1 "Conn_01x03" H 7330 3351 50  0000 L CNN
+F 2 "Connector_JST:JST_XH_B3B-XH-AM_1x03_P2.50mm_Vertical" H 7250 3400 50  0001 C CNN
+F 3 "~" H 7250 3400 50  0001 C CNN
+	1    7250 3400
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J10
+U 1 1 5E57F208
+P 7250 3750
+F 0 "J10" H 7330 3792 50  0000 L CNN
+F 1 "Conn_01x03" H 7330 3701 50  0000 L CNN
+F 2 "Connector_JST:JST_XH_B3B-XH-AM_1x03_P2.50mm_Vertical" H 7250 3750 50  0001 C CNN
+F 3 "~" H 7250 3750 50  0001 C CNN
+	1    7250 3750
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7050 1450 7050 1400
+Connection ~ 6100 2300
+Wire Wire Line
+	7050 2300 6100 2300
+Wire Wire Line
+	6500 1650 6500 2000
+Connection ~ 6500 2000
+Wire Wire Line
+	7050 2000 6500 2000
+Wire Wire Line
+	7050 1650 6500 1650
+Connection ~ 6500 1650
+Wire Wire Line
+	7050 1900 6100 1900
+Connection ~ 6100 1900
+Wire Wire Line
+	6100 1900 6100 2300
+Wire Wire Line
+	7650 3200 4950 3150
+Wire Wire Line
+	7050 3050 6100 3050
+Wire Wire Line
+	7050 3150 6500 3150
+Wire Wire Line
+	7050 3400 6100 3400
+Wire Wire Line
+	6100 3400 6100 3050
+Connection ~ 6100 3050
+Wire Wire Line
+	7050 3500 6500 3500
+Wire Wire Line
+	6500 3500 6500 3150
+Connection ~ 6500 3150
+Wire Wire Line
+	7050 3750 6100 3750
+Wire Wire Line
+	6100 3750 6100 3400
+Connection ~ 6100 3400
+Wire Wire Line
+	6500 3850 6500 3500
+Connection ~ 6500 3500
+Wire Wire Line
+	7600 2200 7600 2500
+Wire Wire Line
+	6100 1550 6100 1900
+Connection ~ 6100 1550
+Wire Wire Line
+	7050 1550 6100 1550
+Wire Wire Line
+	6500 2000 6500 2400
+Wire Wire Line
+	6500 2400 7050 2400
+Connection ~ 6500 2400
+Wire Wire Line
+	6500 2400 6500 2750
+Wire Wire Line
+	6500 2750 7050 2750
+Connection ~ 6500 2750
+Wire Wire Line
+	6500 2750 6500 3150
+Wire Wire Line
+	6100 2300 6100 2350
+Wire Wire Line
+	6100 2650 7050 2650
+Connection ~ 6100 2650
+Wire Wire Line
+	6100 2650 6100 3050
+Wire Wire Line
+	6100 950  6100 1100
+Wire Wire Line
+	6100 950  7600 950 
+Wire Wire Line
+	7050 1250 6100 1250
+Connection ~ 6100 1250
+Wire Wire Line
+	6100 1250 6100 1550
+Wire Wire Line
+	7050 1350 6500 1350
+Wire Wire Line
+	6500 1350 6500 1650
+Wire Wire Line
+	7050 1050 7050 1150
+Wire Wire Line
+	7500 1400 7500 1800
+Wire Wire Line
+	7550 1050 7550 1700
+Wire Wire Line
+	7550 1750 7550 1900
+Wire Wire Line
+	7050 1400 7100 1400
+Wire Wire Line
+	7550 1050 7050 1050
+Wire Wire Line
+	6100 1100 6100 1250
+Connection ~ 6100 1100
+$Comp
+L Device:R R8
+U 1 1 5E699932
+P 7050 900
+F 0 "R8" H 7120 946 50  0000 L CNN
+F 1 "R" H 7120 855 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 6980 900 50  0001 C CNN
+F 3 "~" H 7050 900 50  0001 C CNN
+	1    7050 900 
+	1    0    0    -1  
+$EndComp
+Connection ~ 7050 1050
+$Comp
+L Device:R R9
+U 1 1 5E69A243
+P 7100 1250
+F 0 "R9" H 7170 1296 50  0000 L CNN
+F 1 "R" H 7170 1205 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 7030 1250 50  0001 C CNN
+F 3 "~" H 7100 1250 50  0001 C CNN
+	1    7100 1250
+	1    0    0    -1  
+$EndComp
+Connection ~ 7100 1400
+Wire Wire Line
+	7100 1400 7500 1400
+$Comp
+L Device:R R7
+U 1 1 5E69CA29
+P 6950 1600
+F 0 "R7" H 7020 1646 50  0000 L CNN
+F 1 "R" H 7020 1555 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 6880 1600 50  0001 C CNN
+F 3 "~" H 6950 1600 50  0001 C CNN
+	1    6950 1600
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6850 1750 6850 1800
+Wire Wire Line
+	6950 1750 7550 1750
+Wire Wire Line
+	6950 1750 6850 1750
+Connection ~ 6950 1750
+Wire Wire Line
+	6800 2200 7050 2200
+Wire Wire Line
+	6850 1800 7050 1800
+Wire Wire Line
+	7650 2150 6900 2150
+Wire Wire Line
+	7650 2000 7650 2150
+$Comp
+L Device:R R6
+U 1 1 5E6B2DBD
+P 6900 2000
+F 0 "R6" H 6970 2046 50  0000 L CNN
+F 1 "R" H 6970 1955 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 6830 2000 50  0001 C CNN
+F 3 "~" H 6900 2000 50  0001 C CNN
+	1    6900 2000
+	1    0    0    -1  
+$EndComp
+Connection ~ 6900 2150
+Wire Wire Line
+	6900 2150 6800 2150
+$Comp
+L Device:R R5
+U 1 1 608B6D69
+P 6800 2400
+F 0 "R5" H 6870 2446 50  0000 L CNN
+F 1 "R" H 6870 2355 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 6730 2400 50  0001 C CNN
+F 3 "~" H 6800 2400 50  0001 C CNN
+	1    6800 2400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6650 2850 6650 2950
+Wire Wire Line
+	6650 2950 7050 2950
+Wire Wire Line
+	6650 2850 6750 2850
+$Comp
+L Device:R R4
+U 1 1 5E6BD5FD
+P 6750 2700
+F 0 "R4" H 6820 2746 50  0000 L CNN
+F 1 "R" H 6820 2655 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 6680 2700 50  0001 C CNN
+F 3 "~" H 6750 2700 50  0001 C CNN
+	1    6750 2700
+	1    0    0    -1  
+$EndComp
+Connection ~ 6750 2850
+Wire Wire Line
+	6750 2850 7650 2850
+Wire Wire Line
+	7400 3250 6650 3250
+Wire Wire Line
+	6650 3250 6650 3300
+Wire Wire Line
+	6650 3300 6700 3300
+Wire Wire Line
+	7400 3250 7400 3300
+Wire Wire Line
+	7400 3300 5000 3250
+$Comp
+L Device:R R3
+U 1 1 608B6D6A
+P 6700 3150
+F 0 "R3" H 6770 3196 50  0000 L CNN
+F 1 "R" H 6770 3105 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 6630 3150 50  0001 C CNN
+F 3 "~" H 6700 3150 50  0001 C CNN
+	1    6700 3150
+	1    0    0    -1  
+$EndComp
+Connection ~ 6700 3300
+Wire Wire Line
+	6700 3300 7050 3300
+Wire Wire Line
+	7400 3650 7400 3600
+Wire Wire Line
+	7400 3600 6600 3600
+Wire Wire Line
+	6600 3600 6600 3650
+Wire Wire Line
+	6600 3650 7050 3650
+Wire Wire Line
+	7400 3650 4050 3550
+$Comp
+L Device:R R2
+U 1 1 608B6D6B
+P 6600 3450
+F 0 "R2" H 6670 3496 50  0000 L CNN
+F 1 "R" H 6670 3405 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 6530 3450 50  0001 C CNN
+F 3 "~" H 6600 3450 50  0001 C CNN
+	1    6600 3450
+	1    0    0    -1  
+$EndComp
+Connection ~ 6600 3600
+Wire Wire Line
+	6100 950  6100 750 
+Connection ~ 6100 950 
+Wire Wire Line
+	7050 750  7100 750 
+Wire Wire Line
+	7100 750  7100 1100
+Connection ~ 7050 750 
+Wire Wire Line
+	6950 1450 6950 750 
+Connection ~ 6950 750 
+Wire Wire Line
+	6950 750  7050 750 
+Wire Wire Line
+	6900 1850 6900 750 
+Connection ~ 6900 750 
+Wire Wire Line
+	6900 750  6950 750 
+Wire Wire Line
+	6100 750  6550 750 
+Wire Wire Line
+	6800 2150 6800 2200
+Wire Wire Line
+	6800 2250 6750 2250
+Wire Wire Line
+	6750 2250 6750 750 
+Connection ~ 6750 750 
+Wire Wire Line
+	6750 750  6900 750 
+Wire Wire Line
+	6750 2550 6700 2550
+Wire Wire Line
+	6700 2550 6700 750 
+Connection ~ 6700 750 
+Wire Wire Line
+	6700 750  6750 750 
+Wire Wire Line
+	6700 3000 6600 3000
+Wire Wire Line
+	6600 3000 6600 750 
+Connection ~ 6600 750 
+Wire Wire Line
+	6600 750  6700 750 
+Wire Wire Line
+	6600 3300 6550 3300
+Wire Wire Line
+	6550 3300 6550 750 
+Connection ~ 6550 750 
+Wire Wire Line
+	6550 750  6600 750 
+$Comp
+L Device:R R10
+U 1 1 608B6D6C
+P 7600 800
+F 0 "R10" H 7670 846 50  0000 L CNN
+F 1 "R" H 7670 755 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 7530 800 50  0001 C CNN
+F 3 "~" H 7600 800 50  0001 C CNN
+	1    7600 800 
+	1    0    0    -1  
+$EndComp
+Connection ~ 7600 950 
+Wire Wire Line
+	7600 950  7700 950 
+Wire Wire Line
+	7600 650  7550 650 
+Wire Wire Line
+	7550 750  7100 750 
+Wire Wire Line
+	7550 650  7550 750 
+Connection ~ 7100 750 
+Wire Wire Line
+	4250 1700 7750 650 
+Wire Wire Line
+	7750 650  7600 650 
+Connection ~ 7600 650 
+Wire Wire Line
+	6500 3850 7050 3850
+Connection ~ 6500 3850
+Wire Wire Line
+	6500 3850 6500 3900
+Wire Wire Line
+	6500 3900 5450 2850
+Wire Wire Line
+	7650 2850 7650 3200
+Wire Wire Line
+	6100 3750 6100 4000
+Wire Wire Line
+	6100 4000 7450 4000
+Wire Wire Line
+	7450 4000 7450 2400
+Connection ~ 6100 3750
+Wire Wire Line
+	7600 2200 4200 2150
+Wire Wire Line
+	7650 2000 4200 1950
+Wire Wire Line
+	7550 1900 4200 1850
+Wire Wire Line
+	7500 1800 4200 1750
+Wire Wire Line
+	4200 1650 7550 1700
+Wire Wire Line
+	4200 1550 7700 950 
+Wire Wire Line
+	7050 3400 4850 2300
+Connection ~ 7050 3400
+$Comp
+L Connector_Generic:Conn_01x04 J2
+U 1 1 5E524B30
+P 5150 1000
+F 0 "J2" H 5230 992 50  0000 L CNN
+F 1 "Conn_01x04" H 5230 901 50  0000 L CNN
+F 2 "Connector_JST:JST_XH_B4B-XH-AM_1x04_P2.50mm_Vertical" H 5150 1000 50  0001 C CNN
+F 3 "~" H 5150 1000 50  0001 C CNN
+	1    5150 1000
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	5000 3250 5000 1950
+Wire Wire Line
+	4200 2850 7700 4150
+Wire Wire Line
+	5050 2750 7050 3400
+Wire Wire Line
+	4700 2850 4900 2650
+Wire Wire Line
+	5000 600  4900 2650
+Wire Wire Line
+	6500 2750 5050 2750
+Wire Wire Line
+	7700 4150 5000 800 
+Wire Wire Line
+	5450 2850 5000 900 
+Wire Wire Line
+	5000 800  4950 800 
+Wire Wire Line
+	5000 600  5150 800 
+Wire Wire Line
+	5000 700  5250 800 
+Wire Wire Line
+	5000 900  5050 800 
+Wire Wire Line
+	6800 2500 7600 2500
+Wire Wire Line
+	4200 2250 4700 2450
+Wire Wire Line
+	7050 2550 6800 2550
+Wire Wire Line
+	5050 2150 4700 2150
+Wire Wire Line
+	4950 2050 4700 2050
+Wire Wire Line
+	5000 1950 4700 1950
+$Comp
+L 新サブマイコン-rescue:Conn_02x14_Counter_Clockwise-conn_02x14_counter_clockwise J1
+U 1 1 5E518B82
+P 4400 2150
+F 0 "J1" H 4450 2967 50  0000 C CNN
+F 1 "Conn_02x14_Counter_Clockwise" H 4450 2876 50  0000 C CNN
+F 2 "Package_DIP:DIP-28_W7.62mm" H 4400 2150 50  0001 C CNN
+F 3 "~" H 4400 2150 50  0001 C CNN
+	1    4400 2150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5000 700  6800 2500
+Wire Wire Line
+	4700 2450 6100 2450
+Connection ~ 4700 2450
+Connection ~ 6100 2450
+Wire Wire Line
+	6100 2450 6100 2650
+Wire Wire Line
+	4700 2350 6100 2350
+Connection ~ 6100 2350
+Wire Wire Line
+	6100 2350 6100 2450
+$EndSCHEMATC

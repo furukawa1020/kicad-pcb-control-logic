@@ -1,0 +1,281 @@
+EESchema Schematic File Version 4
+LIBS:gogo-cache
+EELAYER 29 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L Sensor_Proximity:TSSP58P38 U6
+U 1 1 5F277BE4
+P 2350 1400
+F 0 "U6" H 2338 1825 50  0000 C CNN
+F 1 "TSSP58P38" H 2338 1734 50  0000 C CNN
+F 2 "OptoDevice:Vishay_MINICAST-3Pin" H 2300 1025 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/82462/tsop581.pdf" H 3000 1700 50  0001 C CNN
+	1    2350 1400
+	1    0    0    -1  
+$EndComp
+$Comp
+L Sensor_Proximity:TSSP58P38 U2
+U 1 1 5F27937E
+P 2300 2100
+F 0 "U2" H 2288 2525 50  0000 C CNN
+F 1 "TSSP58P38" H 2288 2434 50  0000 C CNN
+F 2 "OptoDevice:Vishay_MINICAST-3Pin" H 2250 1725 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/82462/tsop581.pdf" H 2950 2400 50  0001 C CNN
+	1    2300 2100
+	1    0    0    -1  
+$EndComp
+$Comp
+L Sensor_Proximity:TSSP58P38 U7
+U 1 1 5F27A7AB
+P 2350 2750
+F 0 "U7" H 2338 3175 50  0000 C CNN
+F 1 "TSSP58P38" H 2338 3084 50  0000 C CNN
+F 2 "OptoDevice:Vishay_MINICAST-3Pin" H 2300 2375 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/82462/tsop581.pdf" H 3000 3050 50  0001 C CNN
+	1    2350 2750
+	1    0    0    -1  
+$EndComp
+$Comp
+L Sensor_Proximity:TSSP58P38 U8
+U 1 1 5F27B6BD
+P 2350 3400
+F 0 "U8" H 2338 3825 50  0000 C CNN
+F 1 "TSSP58P38" H 2338 3734 50  0000 C CNN
+F 2 "OptoDevice:Vishay_MINICAST-3Pin" H 2300 3025 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/82462/tsop581.pdf" H 3000 3700 50  0001 C CNN
+	1    2350 3400
+	1    0    0    -1  
+$EndComp
+$Comp
+L Sensor_Proximity:TSSP58P38 U3
+U 1 1 5F27C5FD
+P 2300 4050
+F 0 "U3" H 2288 4475 50  0000 C CNN
+F 1 "TSSP58P38" H 2288 4384 50  0000 C CNN
+F 2 "OptoDevice:Vishay_MINICAST-3Pin" H 2250 3675 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/82462/tsop581.pdf" H 2950 4350 50  0001 C CNN
+	1    2300 4050
+	1    0    0    -1  
+$EndComp
+$Comp
+L Sensor_Proximity:TSSP58P38 U4
+U 1 1 5F27D7E2
+P 2300 4750
+F 0 "U4" H 2288 5175 50  0000 C CNN
+F 1 "TSSP58P38" H 2288 5084 50  0000 C CNN
+F 2 "OptoDevice:Vishay_MINICAST-3Pin" H 2250 4375 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/82462/tsop581.pdf" H 2950 5050 50  0001 C CNN
+	1    2300 4750
+	1    0    0    -1  
+$EndComp
+$Comp
+L Sensor_Proximity:TSSP58P38 U5
+U 1 1 5F27E95D
+P 2300 5350
+F 0 "U5" H 2288 5775 50  0000 C CNN
+F 1 "TSSP58P38" H 2288 5684 50  0000 C CNN
+F 2 "OptoDevice:Vishay_MINICAST-3Pin" H 2250 4975 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/82462/tsop581.pdf" H 2950 5650 50  0001 C CNN
+	1    2300 5350
+	1    0    0    -1  
+$EndComp
+$Comp
+L Sensor_Proximity:TSSP58P38 U1
+U 1 1 5F27EE87
+P 2250 6000
+F 0 "U1" H 2238 6425 50  0000 C CNN
+F 1 "TSSP58P38" H 2238 6334 50  0000 C CNN
+F 2 "OptoDevice:Vishay_MINICAST-3Pin" H 2200 5625 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/82462/tsop581.pdf" H 2900 6300 50  0001 C CNN
+	1    2250 6000
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R R2
+U 1 1 5F2B506E
+P 2900 1050
+F 0 "R2" H 2970 1096 50  0000 L CNN
+F 1 "R" H 2970 1005 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 2830 1050 50  0001 C CNN
+F 3 "~" H 2900 1050 50  0001 C CNN
+	1    2900 1050
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R R7
+U 1 1 5F2B60EB
+P 3000 1700
+F 0 "R7" H 3070 1746 50  0000 L CNN
+F 1 "R" H 3070 1655 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 2930 1700 50  0001 C CNN
+F 3 "~" H 3000 1700 50  0001 C CNN
+	1    3000 1700
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R R8
+U 1 1 5F2B670F
+P 3000 2450
+F 0 "R8" H 3070 2496 50  0000 L CNN
+F 1 "R" H 3070 2405 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 2930 2450 50  0001 C CNN
+F 3 "~" H 3000 2450 50  0001 C CNN
+	1    3000 2450
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R R5
+U 1 1 5F2B7105
+P 2950 3000
+F 0 "R5" H 3020 3046 50  0000 L CNN
+F 1 "R" H 3020 2955 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 2880 3000 50  0001 C CNN
+F 3 "~" H 2950 3000 50  0001 C CNN
+	1    2950 3000
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R R6
+U 1 1 5F2B7493
+P 2950 3750
+F 0 "R6" H 3020 3796 50  0000 L CNN
+F 1 "R" H 3020 3705 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 2880 3750 50  0001 C CNN
+F 3 "~" H 2950 3750 50  0001 C CNN
+	1    2950 3750
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R R3
+U 1 1 5F2B8094
+P 2900 4500
+F 0 "R3" H 2970 4546 50  0000 L CNN
+F 1 "R" H 2970 4455 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 2830 4500 50  0001 C CNN
+F 3 "~" H 2900 4500 50  0001 C CNN
+	1    2900 4500
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R R4
+U 1 1 5F2B86F1
+P 2900 5000
+F 0 "R4" H 2970 5046 50  0000 L CNN
+F 1 "R" H 2970 4955 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 2830 5000 50  0001 C CNN
+F 3 "~" H 2900 5000 50  0001 C CNN
+	1    2900 5000
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R R1
+U 1 1 5F2B8E2F
+P 2850 5650
+F 0 "R1" H 2920 5696 50  0000 L CNN
+F 1 "R" H 2920 5605 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 2780 5650 50  0001 C CNN
+F 3 "~" H 2850 5650 50  0001 C CNN
+	1    2850 5650
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C7
+U 1 1 5F2B9DB5
+P 3250 1200
+F 0 "C7" H 3365 1246 50  0000 L CNN
+F 1 "C" H 3365 1155 50  0000 L CNN
+F 2 "Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm" H 3288 1050 50  0001 C CNN
+F 3 "~" H 3250 1200 50  0001 C CNN
+	1    3250 1200
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C6
+U 1 1 5F2BADE3
+P 3200 1900
+F 0 "C6" H 3315 1946 50  0000 L CNN
+F 1 "C" H 3315 1855 50  0000 L CNN
+F 2 "Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm" H 3238 1750 50  0001 C CNN
+F 3 "~" H 3200 1900 50  0001 C CNN
+	1    3200 1900
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C8
+U 1 1 5F2BB80C
+P 3250 2550
+F 0 "C8" H 3365 2596 50  0000 L CNN
+F 1 "C" H 3365 2505 50  0000 L CNN
+F 2 "Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm" H 3288 2400 50  0001 C CNN
+F 3 "~" H 3250 2550 50  0001 C CNN
+	1    3250 2550
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C3
+U 1 1 5F2BC1D9
+P 3100 3150
+F 0 "C3" H 3215 3196 50  0000 L CNN
+F 1 "C" H 3215 3105 50  0000 L CNN
+F 2 "Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm" H 3138 3000 50  0001 C CNN
+F 3 "~" H 3100 3150 50  0001 C CNN
+	1    3100 3150
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C4
+U 1 1 5F2BC715
+P 3100 4000
+F 0 "C4" H 3215 4046 50  0000 L CNN
+F 1 "C" H 3215 3955 50  0000 L CNN
+F 2 "Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm" H 3138 3850 50  0001 C CNN
+F 3 "~" H 3100 4000 50  0001 C CNN
+	1    3100 4000
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C5
+U 1 1 5F2BD2D5
+P 3100 4700
+F 0 "C5" H 3215 4746 50  0000 L CNN
+F 1 "C" H 3215 4655 50  0000 L CNN
+F 2 "Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm" H 3138 4550 50  0001 C CNN
+F 3 "~" H 3100 4700 50  0001 C CNN
+	1    3100 4700
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C1
+U 1 1 5F2BDE9D
+P 2900 5250
+F 0 "C1" H 3015 5296 50  0000 L CNN
+F 1 "C" H 3015 5205 50  0000 L CNN
+F 2 "Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm" H 2938 5100 50  0001 C CNN
+F 3 "~" H 2900 5250 50  0001 C CNN
+	1    2900 5250
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C2
+U 1 1 5F2BE531
+P 2950 5950
+F 0 "C2" H 3065 5996 50  0000 L CNN
+F 1 "C" H 3065 5905 50  0000 L CNN
+F 2 "Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm" H 2988 5800 50  0001 C CNN
+F 3 "~" H 2950 5950 50  0001 C CNN
+	1    2950 5950
+	1    0    0    -1  
+$EndComp
+$EndSCHEMATC
